@@ -8,7 +8,7 @@
    ===================================================================== */
 window.TRACKING = {
   GTM_ID:        'GTM-XXXXXXX',          // Google Tag Manager (선택)
-  META_PIXEL_ID: 'XXXXXXXXXXXXXXX',     // Meta(페이스북) 픽셀 ID
+  META_PIXEL_ID: '969017872776819',     // Meta 픽셀 ID — VN K-마케팅 랜딩 전용
   GADS_ID:       'AW-XXXXXXXXXX',        // Google Ads 전환 ID
   GADS_LABEL:    'XXXXXXXXXXXXXXXXXXXX', // Google Ads 전환 라벨
   GA4_ID:        'G-XXXXXXXXXX'          // GA4 측정 ID (선택)
