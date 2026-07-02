@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Đăng ký thành công | TREVITY VIETNAM</title>
+<meta name="robots" content="noindex" />
+
+<!-- ===== Theo dõi chuyển đổi — vào trang này = 1 Lead ===== -->
+<script src="tracking.js"></script>
+<script>
+  initTracking();
+  window.addEventListener('load', function(){ setTimeout(fireLead, 300); });
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--primary:#e6187c;--primary-dark:#c01366;--primary-light:#fbdcea;--ink:#2a1a22;--muted:#7a6a72;
+    --grad:linear-gradient(135deg,#f7941e 0%,#ec1c79 100%)}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Be Vietnam Pro","Segoe UI",sans-serif;color:var(--ink);line-height:1.6;
+    -webkit-font-smoothing:antialiased;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:30px 18px;
+    background:radial-gradient(800px 500px at 50% -10%, #ffe0cf 0%, transparent 55%),#fdf7f9}
+  .card{position:relative;width:100%;max-width:440px;background:#fff;border:1px solid #f0dbe4;
+    border-radius:24px;padding:46px 34px;text-align:center;
+    box-shadow:0 30px 70px -28px rgba(214,20,110,.34);animation:rise .6s cubic-bezier(.2,.7,.2,1) both}
+  @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+  @keyframes pop{0%{transform:scale(.5);opacity:0}60%{transform:scale(1.1)}100%{transform:scale(1);opacity:1}}
+  .check{width:74px;height:74px;border-radius:50%;margin:0 auto 22px;background:var(--grad);
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:0 14px 30px -10px rgba(230,24,124,.55);animation:pop .5s .15s both}
+  .check svg{width:36px;height:36px;stroke:#fff;stroke-width:3.5;fill:none}
+  .logo-text{font-size:18px;font-weight:800;letter-spacing:-1px;color:#000}
+  .logo-tag{font-size:10px;font-weight:700;color:var(--primary);border:1px solid var(--primary-light);
+    background:#fdeef5;padding:2px 7px;border-radius:999px;letter-spacing:.08em;margin-left:6px}
+  h1{font-size:24px;font-weight:800;letter-spacing:-.5px;margin-top:6px}
+  p{font-size:15px;color:var(--muted);margin-top:14px}
+  .home{display:inline-block;margin-top:28px;font-weight:700;font-size:15px;color:#fff;text-decoration:none;
+    background:var(--grad);padding:13px 28px;border-radius:11px;
+    box-shadow:0 10px 24px -8px rgba(230,24,124,.5);transition:transform .15s}
+  .home:hover{transform:translateY(-2px)}
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="check"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></div>
+    <div><span class="logo-text">trevity</span><span class="logo-tag">VIETNAM</span></div>
+    <h1>Đăng ký thành công 🎉</h1>
+    <p>Cẩm nang cùng chuyên viên tư vấn sẽ liên hệ với bạn sớm.<br>Vui lòng kiểm tra email &amp; số điện thoại đã nhập.</p>
+    <a class="home" href="index.html">Về trang chủ</a>
+  </div>
+</body>
+</html>

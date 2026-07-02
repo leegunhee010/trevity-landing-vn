@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "trevity-landing-vn", "runtimeExecutable": "python", "runtimeArgs": ["-m", "http.server", "5621"], "port": 5621 }
+  ]
+}

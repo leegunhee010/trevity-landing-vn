@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>TREVITY | Cẩm nang thu hút khách du lịch Hàn Quốc — Miễn phí</title>
+<meta name="description" content="Cẩm nang K-Marketing giúp chủ quán tại Việt Nam thu hút khách du lịch Hàn Quốc qua Naver & blog review — TREVITY VIETNAM" />
+
+<!-- ===== Theo dõi chuyển đổi quảng cáo (ID quản lý tại tracking.js) ===== -->
+<script src="tracking.js"></script>
+<script>initTracking();</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --primary:#e6187c;         /* Trevity magenta */
+    --primary-dark:#c01366;
+    --primary-light:#fbdcea;
+    --primary-50:#fdeef5;
+    --orange:#f7941e;
+    --ink:#2a1a22;
+    --muted:#7a6a72;
+    --line:#f0dbe4;
+    --grad:linear-gradient(135deg,#f7941e 0%,#ec1c79 100%);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:"Be Vietnam Pro","Segoe UI",sans-serif;
+    color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;
+    min-height:100vh;display:flex;align-items:center;justify-content:center;padding:30px 18px;
+    background:
+      radial-gradient(800px 500px at 8% -10%, #ffe0cf 0%, transparent 55%),
+      radial-gradient(760px 520px at 100% 110%, #fbd5e6 0%, transparent 55%),
+      #fdf7f9;
+  }
+  .box{position:relative;width:100%;max-width:480px;
+    animation:rise .6s cubic-bezier(.2,.7,.2,1) both}
+  @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+  .card{background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden;
+    box-shadow:0 30px 70px -28px rgba(214,20,110,.34), 0 6px 18px -10px rgba(0,0,0,.08);}
+  .top{position:relative;padding:30px 30px 26px;color:#fff;overflow:hidden;background:var(--grad)}
+  .top::after{content:"";position:absolute;width:240px;height:240px;border-radius:50%;
+    right:-70px;top:-90px;background:rgba(255,255,255,.15)}
+  .top::before{content:"";position:absolute;width:150px;height:150px;border-radius:50%;
+    right:30px;bottom:-90px;background:rgba(255,255,255,.10)}
+  .logo{display:flex;align-items:center;gap:8px;position:relative;z-index:1}
+  .logo-text{font-size:23px;font-weight:800;letter-spacing:-1px;color:#fff}
+  .logo-tag{font-size:10.5px;font-weight:700;color:#fff;border:1px solid rgba(255,255,255,.55);
+    padding:2px 8px;border-radius:999px;letter-spacing:.08em}
+  .flag{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;
+    background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.3);
+    padding:6px 13px;border-radius:999px;margin:18px 0 14px;position:relative;z-index:1}
+  h1{font-size:25px;line-height:1.34;font-weight:800;letter-spacing:-.5px;position:relative;z-index:1}
+  h1 .hl{color:#ffe27a}
+  .sub{margin-top:12px;font-size:14px;color:rgba(255,255,255,.92);position:relative;z-index:1}
+  .chips{display:flex;flex-wrap:wrap;gap:7px;padding:18px 30px 0}
+  .chip{font-size:12px;font-weight:600;color:var(--primary-dark);background:var(--primary-50);
+    border:1px solid var(--primary-light);padding:6px 11px;border-radius:999px}
+  form{padding:18px 30px 30px;display:flex;flex-direction:column;gap:10px}
+  .field{position:relative}
+  input[type=text],input[type=tel],input[type=email],textarea{
+    width:100%;font-family:inherit;font-size:15px;padding:13px 14px;color:var(--ink);background:#fdf7fa;
+    border:1px solid #efd9e4;border-radius:11px;transition:border-color .15s,box-shadow .15s,background .15s;}
+  input::placeholder,textarea::placeholder{color:#bfa8b4}
+  input:focus,textarea:focus{outline:none;border-color:var(--primary);background:#fff;
+    box-shadow:0 0 0 3px var(--primary-light)}
+  textarea{resize:vertical;min-height:74px}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .agree{display:flex;align-items:flex-start;gap:8px;font-size:12.5px;color:var(--muted);margin-top:2px}
+  .agree input{margin-top:3px;accent-color:var(--primary);width:15px;height:15px;flex:none}
+  .agree a{color:var(--primary);font-weight:600;text-decoration:underline}
+  button{margin-top:6px;border:0;cursor:pointer;font-family:inherit;font-weight:700;font-size:16px;color:#fff;
+    background:var(--grad);padding:16px;border-radius:12px;transition:transform .15s,box-shadow .15s;
+    box-shadow:0 10px 24px -8px rgba(230,24,124,.5)}
+  button:hover{transform:translateY(-2px)}
+  .privacy{display:flex;align-items:center;justify-content:center;gap:6px;
+    font-size:11.5px;color:#b39aa6;text-align:center;margin-top:4px}
+  .biz{text-align:center;font-size:11px;color:#c2adb8;margin-top:16px;line-height:1.7}
+  .biz a{color:#c2adb8;text-decoration:underline}
+  @media(max-width:430px){.row{grid-template-columns:1fr}.top,form{padding-left:22px;padding-right:22px}.chips{padding-left:22px;padding-right:22px}}
+</style>
+</head>
+<body>
+  <div class="box">
+    <div class="card">
+      <div class="top">
+        <div class="logo"><span class="logo-text">trevity</span><span class="logo-tag">VIETNAM</span></div>
+        <div class="flag">🇰🇷 Dành cho chủ quán muốn đón khách Hàn</div>
+        <h1>Thu hút <span class="hl">khách du lịch Hàn Quốc</span> đến quán của bạn</h1>
+        <p class="sub">Cẩm nang K-Marketing của Trevity — cách xuất hiện trên Naver, nơi người Hàn tìm kiếm. Nhận miễn phí.</p>
+      </div>
+
+      <div class="chips">
+        <span class="chip">Naver &amp; blog review</span>
+        <span class="chip">4,6 triệu khách Hàn / năm</span>
+        <span class="chip">Miễn phí</span>
+      </div>
+
+      <form id="leadForm" action="https://formsubmit.co/meeneex2@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="[TREVITY] Đăng ký cẩm nang K-Marketing (VN)">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_template" value="table">
+        <input type="text" name="_honey" style="display:none">
+        <input type="hidden" name="lang" value="vi">
+        <input type="hidden" name="_next" id="nextUrl" value="">
+
+        <div class="field"><input type="text" name="hoten" placeholder="Họ và tên" required></div>
+        <div class="field"><input type="text" name="cuahang" placeholder="Tên cửa hàng / quán" required></div>
+        <div class="row">
+          <div class="field"><input type="text" name="nganh" placeholder="Ngành (quán ăn Hàn, spa…)" required></div>
+          <div class="field"><input type="tel" name="sdt" placeholder="Số điện thoại" required></div>
+        </div>
+        <div class="field"><input type="email" name="email" placeholder="Email nhận cẩm nang" required></div>
+        <div class="field"><textarea name="ghichu" placeholder="Nội dung thêm (câu hỏi, tình hình cửa hàng…)" required></textarea></div>
+
+        <label class="agree">
+          <input type="checkbox" name="dongy" value="đồng ý" required>
+          <span>Tôi đồng ý cho thu thập &amp; sử dụng thông tin cá nhân. <a href="privacy.html" target="_blank">[Chi tiết]</a></span>
+        </label>
+
+        <button type="submit">Nhận cẩm nang miễn phí →</button>
+        <p class="privacy">🔒 Thông tin chỉ dùng để gửi cẩm nang &amp; tư vấn.</p>
+      </form>
+    </div>
+
+    <p class="biz">
+      TREVITY VIETNAM · Hồ Chí Minh · Daegu · Seoul<br>
+      <a href="privacy.html">Chính sách bảo mật</a>
+    </p>
+  </div>
+
+  <script>
+    /* =========================================================
+       Nơi lưu đăng ký
+       - SHEET_ENDPOINT rỗng → gửi qua email (formsubmit)
+       - Điền URL Apps Script (.../exec) → tự động lưu vào Google Sheet
+         (xem google-apps-script/Code.gs, dán URL sau khi deploy)
+       ========================================================= */
+    var SHEET_ENDPOINT = '';   // ← URL Apps Script /exec (điền sau khi deploy)
+
+    (function(){
+      var form    = document.getElementById('leadForm');
+      var base    = location.href.replace(/[?#].*$/, '').replace(/[^/]*$/, '');
+      var nextUrl = base + 'thanks.html';
+      document.getElementById('nextUrl').value = nextUrl;
+
+      if (/\/exec\b/.test(SHEET_ENDPOINT)) {
+        form.addEventListener('submit', function(ev){
+          ev.preventDefault();
+          var btn = form.querySelector('button[type=submit]');
+          btn.disabled = true; btn.textContent = 'Đang gửi…';
+          fetch(SHEET_ENDPOINT, { method:'POST', mode:'no-cors', body:new FormData(form) })
+            .then(function(){ location.href = nextUrl; })
+            .catch(function(){ location.href = nextUrl; });
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
